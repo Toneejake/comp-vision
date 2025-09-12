@@ -19,6 +19,13 @@ An advanced image processing application with multiple filtering capabilities:
 - Sharpening filters (Emboss)
 - Edge detection algorithms (Sobel, Canny, Gaussian-based)
 
+### Lab 3: Histogram Equalization and Contrast Adjustment
+An application demonstrating histogram-based image enhancement techniques:
+- Global histogram equalization for overall contrast improvement
+- CLAHE (Contrast Limited Adaptive Histogram Equalization) for localized enhancement
+- Visual comparison of different enhancement methods
+- Histogram visualization for analyzing pixel distribution changes
+
 ## Prerequisites
 
 - Python 3.6 or higher
@@ -60,6 +67,12 @@ cd lab2
 python main.py
 ```
 
+### Running Lab 3
+```bash
+cd lab3
+python histogram_equalization.py
+```
+
 ## Features Overview
 
 Both applications feature user-friendly graphical interfaces built with Tkinter, allowing for interactive experimentation with computer vision techniques.
@@ -72,8 +85,11 @@ comp-vision/
 ├── lab1/              # First laboratory activity
 │   ├── README.md      # Lab 1 documentation
 │   └── image_editor.py # Lab 1 implementation
-└── lab2/              # Second laboratory activity
-    ├── README.md      # Lab 2 documentation
-    ├── main.py        # Main application entry point
-    ├── image_processor.py # Image processing functions
-    └── requirements.txt # Python package requirements
+├── lab2/              # Second laboratory activity
+│   ├── README.md      # Lab 2 documentation
+│   ├── main.py        # Main application entry point
+│   ├── image_processor.py # Image processing functions
+│   └── requirements.txt # Python package requirements
+└── lab3/              # Third laboratory activity
+    ├── README.md      # Lab 3 documentation
+    └── histogram_equalization.py # Lab 3 implementation
